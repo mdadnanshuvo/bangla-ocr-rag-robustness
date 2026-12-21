@@ -1,0 +1,11 @@
+﻿sample_number,image_id,file_name,original_width,original_height,preview_width,preview_height,scale_factor,total_annotations,category_counts,annotated_file
+1,3648,fdef477f-b4a9-4bc4-bf66-2d5271b65198.png,939,792,700,590,0.74547391,9,"{'paragraph': 4, 'text_box': 5}",D:\RAG Research\audit_reports\annotated_samples\sample_01_image_3648.png
+2,819,4676d42d-55c9-49c0-8282-48b8ef316043.png,1173,1629,648,900,0.55248619,160,"{'paragraph': 84, 'text_box': 76}",D:\RAG Research\audit_reports\annotated_samples\sample_02_image_819.png
+3,9012,555171d8-c674-45f4-84f0-7dfcf74e5f56.png,685,1041,592,900,0.86455331,33,"{'paragraph': 29, 'text_box': 4}",D:\RAG Research\audit_reports\annotated_samples\sample_03_image_9012.png
+4,8024,8a17faac-a7f6-4758-8fb9-aa25b27f9d94.png,792,1255,568,900,0.71713147,13,"{'paragraph': 8, 'text_box': 5}",D:\RAG Research\audit_reports\annotated_samples\sample_04_image_8024.png
+5,7314,7a517374-85b2-44f4-be86-e14397613df4.png,1072,690,700,451,0.65298507,15,"{'paragraph': 10, 'text_box': 5}",D:\RAG Research\audit_reports\annotated_samples\sample_05_image_7314.png
+6,4572,9dc1a65b-7b42-42ed-9317-8f3514960f20.png,1062,732,700,482,0.65913371,14,"{'paragraph': 7, 'text_box': 7}",D:\RAG Research\audit_reports\annotated_samples\sample_06_image_4572.png
+7,3358,01bb6d11-c842-4335-8d26-e3abeb647877.png,984,1349,656,900,0.66716086,7,"{'image': 3, 'text_box': 4}",D:\RAG Research\audit_reports\annotated_samples\sample_07_image_3358.png
+8,17870,db815a83-d483-44ac-9fa4-6d7600e21828.png,868,1454,537,900,0.61898212,5,"{'paragraph': 4, 'text_box': 1}",D:\RAG Research\audit_reports\annotated_samples\sample_08_image_17870.png
+9,2848,0ccffdfb-de2a-47b6-af29-305dba6a0499.png,638,982,585,900,0.91649695,4,"{'paragraph': 3, 'image': 1}",D:\RAG Research\audit_reports\annotated_samples\sample_09_image_2848.png
+10,19349,3ba146dd-5470-49e9-94fa-3d35ac4e7a79.png,604,993,547,900,0.90634441,12,"{'paragraph': 10, 'text_box': 2}",D:\RAG Research\audit_reports\annotated_samples\sample_10_image_19349.png

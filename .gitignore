@@ -1,0 +1,164 @@
+
+# =====================================================
+# Bangla OCR-RAG Robustness Research
+# Git Ignore Configuration
+# =====================================================
+
+
+# -----------------------------------------------------
+# 1. Python generated files
+# -----------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+*.egg
+
+
+# -----------------------------------------------------
+# 2. Virtual environments
+# -----------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+
+# -----------------------------------------------------
+# 3. IDE and editor files
+# -----------------------------------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+
+# -----------------------------------------------------
+# 4. Jupyter Notebook
+# -----------------------------------------------------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Do not ignore .ipynb files.
+# Research notebooks should be version controlled.
+
+
+# -----------------------------------------------------
+# 5. Environment variables and credentials
+# -----------------------------------------------------
+.env
+.env.*
+!.env.example
+
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+
+
+# -----------------------------------------------------
+# 6. Large datasets
+# -----------------------------------------------------
+
+# BaDLAD original image dataset
+archive/badlad_train/badlad_train/
+
+# Other raw datasets
+data/raw/*
+data/external/*
+
+# Generated intermediate and processed datasets
+data/interim/*
+data/processed/*
+
+# Keep dataset directory documentation
+!data/raw/README.md
+!data/external/README.md
+!data/interim/README.md
+!data/processed/README.md
+
+
+# -----------------------------------------------------
+# 7. Model checkpoints and large binary artifacts
+# -----------------------------------------------------
+checkpoints/
+models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.keras
+*.model
+
+
+# -----------------------------------------------------
+# 8. Experiment logs and temporary outputs
+# -----------------------------------------------------
+*.log
+logs/
+tmp/
+temp/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+
+# -----------------------------------------------------
+# 9. Generated experiment artifacts
+# -----------------------------------------------------
+
+# Ignore temporary generated files, not all research results
+*.tmp
+*.bak
+*.swp
+*.orig
+
+# Preserve CSV metrics and selected research figures.
+# Do not globally ignore CSV, JSON, PNG, or PDF files.
+
+
+# -----------------------------------------------------
+# 10. Operating system files
+# -----------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+
+# -----------------------------------------------------
+# 11. Profiling and debugging
+# -----------------------------------------------------
+.prof
+.profraw
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+
+# -----------------------------------------------------
+# 12. Build and packaging artifacts
+# -----------------------------------------------------
+pip-wheel-metadata/
+site/
+*.manifest
+*.spec
+
+# Explicitly exclude the original BaDLAD image dataset
+/archive/badlad_train/badlad_train/

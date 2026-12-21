@@ -1,0 +1,8 @@
+﻿image_id,paragraph_annotation_id,textbox_annotation_id,paragraph_polygon_index,textbox_polygon_index,paragraph_area,textbox_area,intersection_area,polygon_iou,intersection_over_smaller_area,paragraph_contains_textbox,textbox_contains_paragraph,paragraph_polygon_valid,textbox_polygon_valid,paragraph_validity_reason,textbox_validity_reason
+8024,249010,249013,0,0,117324.5,1116.5,1.2516480937498358,1.0567804399845221e-05,0.0011210462102551149,False,False,True,True,Valid Geometry,Valid Geometry
+8024,249010,249017,0,0,117324.5,15002.999999999995,5404.346208383227,0.04257967161181731,0.36021770368481165,False,False,True,True,Valid Geometry,Valid Geometry
+8024,249011,249017,0,0,36088.5,15002.999999999995,3607.37362525964,0.07597009570715439,0.24044348632004542,False,False,True,True,Valid Geometry,Valid Geometry
+8024,249012,249015,0,0,99583.49999999997,5077.0,86.02996128597626,0.0008226669592887015,0.01694503866180348,False,False,True,True,Valid Geometry,Valid Geometry
+8024,249012,249017,0,0,99583.49999999997,15002.999999999995,4295.568550472853,0.038947613317044584,0.2863139739034096,False,False,True,True,Valid Geometry,Valid Geometry
+9012,263713,263718,0,0,13085.375,2050.5,16.488774508744992,0.001090571684778113,0.008041343335159714,False,False,True,True,Valid Geometry,Valid Geometry
+9012,263714,263718,0,0,6272.0,2050.5,236.58148066961974,0.029258454695535528,0.11537745948286747,False,False,True,True,Valid Geometry,Valid Geometry
