@@ -1,0 +1,38 @@
+{
+    "experiment_id": "19704",
+    "normalization": {
+        "unicode": "NFC",
+        "whitespace": "Collapsed to single spaces",
+        "punctuation": "Preserved",
+        "spelling": "Preserved"
+    },
+    "input_files": {
+        "ocr_file": "results\\ocr_pilot\\19704_raw.txt",
+        "reference_file": "data\\ground_truth\\19704_reference.txt",
+        "ocr_sha256": "2ee466c0f14839845f712d025035c897741c83c41a3abc26d993f5b2c38fbfc5",
+        "reference_sha256": "ce7b12a61cf69a2b87ac595c9ec6ceb1b2a57f943fd2e8fc502a33f68a5b3658"
+    },
+    "metrics": {
+        "CER": {
+            "edit_distance": 75,
+            "reference_units": 1579,
+            "hypothesis_units": 1568,
+            "error_rate": 0.04749841671944269,
+            "error_percentage": 4.749841671944269
+        },
+        "WER": {
+            "edit_distance": 46,
+            "reference_units": 234,
+            "hypothesis_units": 246,
+            "error_rate": 0.19658119658119658,
+            "error_percentage": 19.65811965811966
+        },
+        "GER": {
+            "edit_distance": 58,
+            "reference_units": 970,
+            "hypothesis_units": 984,
+            "error_rate": 0.05979381443298969,
+            "error_percentage": 5.979381443298969
+        }
+    }
+}

@@ -1,0 +1,538 @@
+{
+    "experiment_id": "19704",
+    "unit": "Unicode extended grapheme cluster",
+    "normalization": "NFC + collapsed whitespace",
+    "reference_graphemes": 970,
+    "ocr_graphemes": 984,
+    "edit_distance": 58,
+    "error_counts": {
+        "substitution": 44,
+        "deletion": 0,
+        "insertion": 14
+    },
+    "total_errors": 58,
+    "errors": [
+        {
+            "operation": "substitution",
+            "reference": "ভূ",
+            "ocr": "ভু",
+            "ref_index": 11,
+            "ocr_index": 11,
+            "reference_context": "মার্কস পাঠের ভূমিকা পেরেছিলেন",
+            "ocr_context": "মার্কস পাঠের ভুমিকা পেরেছিলেন"
+        },
+        {
+            "operation": "insertion",
+            "reference": "",
+            "ocr": " ",
+            "ref_index": 20,
+            "ocr_index": 20,
+            "reference_context": "মিকা পেরেছিলেন। এর পরপর",
+            "ocr_context": "মিকা পেরেছিলেন | এর পরপ"
+        },
+        {
+            "operation": "substitution",
+            "reference": "।",
+            "ocr": "|",
+            "ref_index": 20,
+            "ocr_index": 21,
+            "reference_context": "মিকা পেরেছিলেন। এর পরপর",
+            "ocr_context": "কা পেরেছিলেন | এর পরপর"
+        },
+        {
+            "operation": "substitution",
+            "reference": "তাঁ",
+            "ocr": "তা",
+            "ref_index": 31,
+            "ocr_index": 32,
+            "reference_context": "র পরপরই তাঁর মৃত্যু ঘটে।",
+            "ocr_context": "র পরপরই তার মৃত্যু ঘটে "
+        },
+        {
+            "operation": "insertion",
+            "reference": "",
+            "ocr": " ",
+            "ref_index": 39,
+            "ocr_index": 40,
+            "reference_context": "তাঁর মৃত্যু ঘটে। দেড় পাতার ",
+            "ocr_context": "তার মৃত্যু ঘটে | দেড় পাতার"
+        },
+        {
+            "operation": "substitution",
+            "reference": "।",
+            "ocr": "|",
+            "ref_index": 39,
+            "ocr_index": 41,
+            "reference_context": "তাঁর মৃত্যু ঘটে। দেড় পাতার ",
+            "ocr_context": "র মৃত্যু ঘটে | দেড় পাতার "
+        },
+        {
+            "operation": "substitution",
+            "reference": "“",
+            "ocr": "\"",
+            "ref_index": 74,
+            "ocr_index": 76,
+            "reference_context": " দিয়েছিলেন, “এখানে এসে পা",
+            "ocr_context": " দিয়েছিলেন, \"এখানে এসে পা"
+        },
+        {
+            "operation": "substitution",
+            "reference": "ণ্ডু",
+            "ocr": "ঙু",
+            "ref_index": 83,
+            "ocr_index": 85,
+            "reference_context": "এখানে এসে পাণ্ডুলিপি থেমে গিয়ে",
+            "ocr_context": "এখানে এসে পাঙুলিপি থেমে গিয়ে"
+        },
+        {
+            "operation": "insertion",
+            "reference": "",
+            "ocr": "\"",
+            "ref_index": 93,
+            "ocr_index": 95,
+            "reference_context": "পি থেমে গিয়েছে” পাণ্ডুলিপির প",
+            "ocr_context": "পি থেমে গিয়েছে\" « পাণুলিপির"
+        },
+        {
+            "operation": "insertion",
+            "reference": "",
+            "ocr": " ",
+            "ref_index": 93,
+            "ocr_index": 96,
+            "reference_context": "পি থেমে গিয়েছে” পাণ্ডুলিপির প",
+            "ocr_context": " থেমে গিয়েছে\" « পাণুলিপির "
+        },
+        {
+            "operation": "substitution",
+            "reference": "”",
+            "ocr": "«",
+            "ref_index": 93,
+            "ocr_index": 97,
+            "reference_context": "পি থেমে গিয়েছে” পাণ্ডুলিপির প",
+            "ocr_context": "থেমে গিয়েছে\" « পাণুলিপির প"
+        },
+        {
+            "operation": "substitution",
+            "reference": "ণ্ডু",
+            "ocr": "ণু",
+            "ref_index": 96,
+            "ocr_index": 100,
+            "reference_context": "মে গিয়েছে” পাণ্ডুলিপির পরের ",
+            "ocr_context": "গিয়েছে\" « পাণুলিপির পরের "
+        },
+        {
+            "operation": "substitution",
+            "reference": "“",
+            "ocr": "\"",
+            "ref_index": 134,
+            "ocr_index": 138,
+            "reference_context": "ন্ন হয় নি। “এখানে এসে পা",
+            "ocr_context": "ন্ন হয় নি। \"এখানে এসে পা"
+        },
+        {
+            "operation": "substitution",
+            "reference": "ণ্ডু",
+            "ocr": "ঙ্ছু",
+            "ref_index": 143,
+            "ocr_index": 147,
+            "reference_context": "এখানে এসে পাণ্ডুলিপি থেমে গিয়ে",
+            "ocr_context": "এখানে এসে পাঙ্ছুলিপি থেমে গিয়ে"
+        },
+        {
+            "operation": "substitution",
+            "reference": "লে",
+            "ocr": "লি",
+            "ref_index": 187,
+            "ocr_index": 191,
+            "reference_context": "সের পাণ্ডুলিপি লেখা বন্ধের পর",
+            "ocr_context": "সের পাণ্ডুলিপি লিখা বন্ধের পর"
+        },
+        {
+            "operation": "insertion",
+            "reference": "",
+            "ocr": " ",
+            "ref_index": 199,
+            "ocr_index": 203,
+            "reference_context": "ন্ধের পর থেকে। বিক্ষিপ্তভাবে আ",
+            "ocr_context": "ন্ধের পর থেকে । বিক্ষিপ্তভাবে "
+        },
+        {
+            "operation": "substitution",
+            "reference": "সং",
+            "ocr": " ",
+            "ref_index": 267,
+            "ocr_index": 272,
+            "reference_context": "এমনকি শ্রেণী-সংক্রান্ত আলোচনায়",
+            "ocr_context": "এমনকি শ্রেণী- ক্রোন্ত আলোচনায়"
+        },
+        {
+            "operation": "substitution",
+            "reference": "ক্রা",
+            "ocr": "ক্রো",
+            "ref_index": 268,
+            "ocr_index": 273,
+            "reference_context": "মনকি শ্রেণী-সংক্রান্ত আলোচনায় ",
+            "ocr_context": "মনকি শ্রেণী- ক্রোন্ত আলোচনায় "
+        },
+        {
+            "operation": "insertion",
+            "reference": "",
+            "ocr": " ",
+            "ref_index": 326,
+            "ocr_index": 331,
+            "reference_context": "হয় নি এখনো। ফলে ‘শ্রেণী’",
+            "ocr_context": "হয় নি এখনো | ফলে 'শ্রেণী"
+        },
+        {
+            "operation": "substitution",
+            "reference": "।",
+            "ocr": "|",
+            "ref_index": 326,
+            "ocr_index": 332,
+            "reference_context": "হয় নি এখনো। ফলে ‘শ্রেণী’",
+            "ocr_context": "য় নি এখনো | ফলে 'শ্রেণী'"
+        },
+        {
+            "operation": "substitution",
+            "reference": "‘",
+            "ocr": "'",
+            "ref_index": 331,
+            "ocr_index": 337,
+            "reference_context": "এখনো। ফলে ‘শ্রেণী’ শব্দটির",
+            "ocr_context": "খনো | ফলে 'শ্রেণী' শব্দটির"
+        },
+        {
+            "operation": "substitution",
+            "reference": "’",
+            "ocr": "'",
+            "ref_index": 334,
+            "ocr_index": 340,
+            "reference_context": "। ফলে ‘শ্রেণী’ শব্দটির নানা",
+            "ocr_context": "| ফলে 'শ্রেণী' শব্দটির নানা"
+        },
+        {
+            "operation": "substitution",
+            "reference": "যা",
+            "ocr": "a",
+            "ref_index": 360,
+            "ocr_index": 366,
+            "reference_context": "র লক্ষ করা যায়। অতি প্রতি",
+            "ocr_context": "র লক্ষ করা ag) অতি প্রতি"
+        },
+        {
+            "operation": "substitution",
+            "reference": "য়",
+            "ocr": "g",
+            "ref_index": 361,
+            "ocr_index": 367,
+            "reference_context": " লক্ষ করা যায়। অতি প্রতিক্রি",
+            "ocr_context": " লক্ষ করা ag) অতি প্রতিক্রি"
+        },
+        {
+            "operation": "substitution",
+            "reference": "।",
+            "ocr": ")",
+            "ref_index": 362,
+            "ocr_index": 368,
+            "reference_context": "লক্ষ করা যায়। অতি প্রতিক্রিয়া",
+            "ocr_context": "লক্ষ করা ag) অতি প্রতিক্রিয়া"
+        },
+        {
+            "operation": "substitution",
+            "reference": "মা",
+            "ocr": "যা",
+            "ref_index": 374,
+            "ocr_index": 380,
+            "reference_context": " প্রতিক্রিয়াশীল মার্কস বিরোধী চি",
+            "ocr_context": " প্রতিক্রিয়াশীল যার্কস বিরোধী চি"
+        },
+        {
+            "operation": "substitution",
+            "reference": "ন্তা",
+            "ocr": "ত্তা",
+            "ref_index": 383,
+            "ocr_index": 389,
+            "reference_context": "র্কস বিরোধী চিন্তাও শ্রেণী, শ্রেণী",
+            "ocr_context": "র্কস বিরোধী চিত্তাও শ্রেণী, শ্রেণী"
+        },
+        {
+            "operation": "substitution",
+            "reference": "শ্রে",
+            "ocr": "খে",
+            "ref_index": 398,
+            "ocr_index": 404,
+            "reference_context": "শ্রেণী-সংগ্রাম, শ্রেণী-সচেতনতা ",
+            "ocr_context": "শ্রেণী-সংগ্রাম, খেণী- সচেতনতা"
+        },
+        {
+            "operation": "insertion",
+            "reference": "",
+            "ocr": " ",
+            "ref_index": 401,
+            "ocr_index": 407,
+            "reference_context": "সংগ্রাম, শ্রেণী-সচেতনতা প্রভৃতি",
+            "ocr_context": "সংগ্রাম, খেণী- সচেতনতা প্রভৃ"
+        },
+        {
+            "operation": "insertion",
+            "reference": "",
+            "ocr": "A",
+            "ref_index": 454,
+            "ocr_index": 461,
+            "reference_context": ", চেনা যায় না। এ অবস্থা ",
+            "ocr_context": ", চেনা যায় AT | এ অব"
+        },
+        {
+            "operation": "insertion",
+            "reference": "",
+            "ocr": "T",
+            "ref_index": 454,
+            "ocr_index": 462,
+            "reference_context": ", চেনা যায় না। এ অবস্থা ",
+            "ocr_context": " চেনা যায় AT | এ অবস্থা"
+        },
+        {
+            "operation": "substitution",
+            "reference": "না",
+            "ocr": " ",
+            "ref_index": 454,
+            "ocr_index": 463,
+            "reference_context": ", চেনা যায় না। এ অবস্থা ",
+            "ocr_context": "চেনা যায় AT | এ অবস্থা "
+        },
+        {
+            "operation": "substitution",
+            "reference": "।",
+            "ocr": "|",
+            "ref_index": 455,
+            "ocr_index": 464,
+            "reference_context": " চেনা যায় না। এ অবস্থা থে",
+            "ocr_context": "না যায় AT | এ অবস্থা থে"
+        },
+        {
+            "operation": "substitution",
+            "reference": "ষ্ক্র",
+            "ocr": "ষ্ক",
+            "ref_index": 467,
+            "ocr_index": 476,
+            "reference_context": "অবস্থা থেকে নিষ্ক্রমণের দুটো প",
+            "ocr_context": "অবস্থা থেকে নিষ্কমণের দুটো প"
+        },
+        {
+            "operation": "insertion",
+            "reference": "",
+            "ocr": " ",
+            "ref_index": 526,
+            "ocr_index": 535,
+            "reference_context": " সম্ভবত গৌণ। তাই আপাতত",
+            "ocr_context": " সম্ভবত গৌণ । তাই আপাত"
+        },
+        {
+            "operation": "substitution",
+            "reference": "তাঁ",
+            "ocr": "তা",
+            "ref_index": 602,
+            "ocr_index": 612,
+            "reference_context": "সংক্রান্ত বিষয়ে তাঁর চিন্তার স্ববি",
+            "ocr_context": "সংক্রান্ত বিষয়ে তার চিন্তার স্ববি"
+        },
+        {
+            "operation": "substitution",
+            "reference": "।",
+            "ocr": "!",
+            "ref_index": 623,
+            "ocr_index": 633,
+            "reference_context": "লো শনাক্ত করা। এই শনাক্তক",
+            "ocr_context": "লো শনাক্ত করা! এই শলাক্তক"
+        },
+        {
+            "operation": "substitution",
+            "reference": "না",
+            "ocr": "লা",
+            "ref_index": 629,
+            "ocr_index": 639,
+            "reference_context": "করা। এই শনাক্তকরণ প্রক্রিয়া",
+            "ocr_context": "করা! এই শলাক্তকরণ প্রক্রিয়া"
+        },
+        {
+            "operation": "substitution",
+            "reference": "তাঁ",
+            "ocr": "তা",
+            "ref_index": 646,
+            "ocr_index": 656,
+            "reference_context": "র মধ্য দিয়ে তাঁর পরিণত উ",
+            "ocr_context": "র মধ্য দিয়ে তার পরিণত উ"
+        },
+        {
+            "operation": "insertion",
+            "reference": "",
+            "ocr": "F",
+            "ref_index": 707,
+            "ocr_index": 717,
+            "reference_context": " একটা বড়ো কর্তব্য। দুই :",
+            "ocr_context": " একটা বড়ো FSF | দুই "
+        },
+        {
+            "operation": "substitution",
+            "reference": "ক",
+            "ocr": "S",
+            "ref_index": 707,
+            "ocr_index": 718,
+            "reference_context": " একটা বড়ো কর্তব্য। দুই :",
+            "ocr_context": "একটা বড়ো FSF | দুই :"
+        },
+        {
+            "operation": "substitution",
+            "reference": "র্ত",
+            "ocr": "F",
+            "ref_index": 708,
+            "ocr_index": 719,
+            "reference_context": "একটা বড়ো কর্তব্য। দুই : ",
+            "ocr_context": "কটা বড়ো FSF | দুই : "
+        },
+        {
+            "operation": "substitution",
+            "reference": "ব্য",
+            "ocr": " ",
+            "ref_index": 709,
+            "ocr_index": 720,
+            "reference_context": "কটা বড়ো কর্তব্য। দুই : লে",
+            "ocr_context": "টা বড়ো FSF | দুই : লে"
+        },
+        {
+            "operation": "substitution",
+            "reference": "।",
+            "ocr": "|",
+            "ref_index": 710,
+            "ocr_index": 721,
+            "reference_context": "টা বড়ো কর্তব্য। দুই : লেনি",
+            "ocr_context": " বড়ো FSF | দুই : লেনি"
+        },
+        {
+            "operation": "insertion",
+            "reference": "",
+            "ocr": " ",
+            "ref_index": 729,
+            "ocr_index": 740,
+            "reference_context": " দ্বারস্থ হওয়া। শুধুমাত্র তাত্ত্বি",
+            "ocr_context": " দ্বারস্থ হওয়া ৷ শুধুমাত্র তা"
+        },
+        {
+            "operation": "substitution",
+            "reference": "।",
+            "ocr": "৷",
+            "ref_index": 729,
+            "ocr_index": 741,
+            "reference_context": " দ্বারস্থ হওয়া। শুধুমাত্র তাত্ত্বি",
+            "ocr_context": "দ্বারস্থ হওয়া ৷ শুধুমাত্র তাত্ত্বি"
+        },
+        {
+            "operation": "substitution",
+            "reference": "কী",
+            "ocr": "কি",
+            "ref_index": 762,
+            "ocr_index": 774,
+            "reference_context": "ক দিয়ে তিনি কীভাবে শ্রেণী শনা",
+            "ocr_context": "ক দিয়ে তিনি কিভাবে শ্রেণী শনা"
+        },
+        {
+            "operation": "substitution",
+            "reference": "কী",
+            "ocr": "কি",
+            "ref_index": 788,
+            "ocr_index": 800,
+            "reference_context": " তার ভিত্তিতে কীভাবে রণকৌশল",
+            "ocr_context": " তার ভিত্তিতে কিভাবে রণকৌশল"
+        },
+        {
+            "operation": "substitution",
+            "reference": "‘",
+            "ocr": "'",
+            "ref_index": 861,
+            "ocr_index": 873,
+            "reference_context": "মধ্যেই কেবল ‘শ্রেণী’ শব্দটির",
+            "ocr_context": "মধ্যেই কেবল 'শ্রেণী' শব্দটির"
+        },
+        {
+            "operation": "substitution",
+            "reference": "’",
+            "ocr": "'",
+            "ref_index": 864,
+            "ocr_index": 876,
+            "reference_context": " কেবল ‘শ্রেণী’ শব্দটির তাত্ত্বি",
+            "ocr_context": " কেবল 'শ্রেণী' শব্দটির তাত্তি"
+        },
+        {
+            "operation": "substitution",
+            "reference": "ত্ত্বি",
+            "ocr": "ত্তি",
+            "ref_index": 872,
+            "ocr_index": 884,
+            "reference_context": "’ শব্দটির তাত্ত্বিক ও প্রায়োগিক",
+            "ocr_context": "' শব্দটির তাত্তিক ও প্রায়োগিক"
+        },
+        {
+            "operation": "insertion",
+            "reference": "",
+            "ocr": "f",
+            "ref_index": 923,
+            "ocr_index": 935,
+            "reference_context": "ন, যে কোনো বিপ্লবীর চিন্তা ও",
+            "ocr_context": "ন, যে কোনো fades চিন্তা "
+        },
+        {
+            "operation": "substitution",
+            "reference": "বি",
+            "ocr": "a",
+            "ref_index": 923,
+            "ocr_index": 936,
+            "reference_context": "ন, যে কোনো বিপ্লবীর চিন্তা ও",
+            "ocr_context": ", যে কোনো fades চিন্তা ও"
+        },
+        {
+            "operation": "substitution",
+            "reference": "প্ল",
+            "ocr": "d",
+            "ref_index": 924,
+            "ocr_index": 937,
+            "reference_context": ", যে কোনো বিপ্লবীর চিন্তা ও ",
+            "ocr_context": " যে কোনো fades চিন্তা ও "
+        },
+        {
+            "operation": "substitution",
+            "reference": "বী",
+            "ocr": "e",
+            "ref_index": 925,
+            "ocr_index": 938,
+            "reference_context": " যে কোনো বিপ্লবীর চিন্তা ও চ",
+            "ocr_context": "যে কোনো fades চিন্তা ও চ"
+        },
+        {
+            "operation": "substitution",
+            "reference": "র",
+            "ocr": "s",
+            "ref_index": 926,
+            "ocr_index": 939,
+            "reference_context": "যে কোনো বিপ্লবীর চিন্তা ও চর্চা",
+            "ocr_context": " কোনো fades চিন্তা ও চর্চা"
+        },
+        {
+            "operation": "insertion",
+            "reference": "",
+            "ocr": " ",
+            "ref_index": 969,
+            "ocr_index": 982,
+            "reference_context": "চক হতে বাধ্য।",
+            "ocr_context": "চক হতে বাধ্য |"
+        },
+        {
+            "operation": "substitution",
+            "reference": "।",
+            "ocr": "|",
+            "ref_index": 969,
+            "ocr_index": 983,
+            "reference_context": "চক হতে বাধ্য।",
+            "ocr_context": "ক হতে বাধ্য |"
+        }
+    ]
+}

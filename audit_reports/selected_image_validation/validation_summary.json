@@ -1,0 +1,20 @@
+{
+    "project": "Bangla OCR RAG Robustness",
+    "dataset": "BaDLAD",
+    "manifest": "audit_reports\\sample_audit_30\\audit_review_log.csv",
+    "total_selected_images": 30,
+    "total_validated_images": 30,
+    "total_annotations": 641,
+    "total_validated_annotations": 641,
+    "missing_images": 0,
+    "dimension_mismatches": 0,
+    "duplicate_manifest_image_ids": [],
+    "image_status_counts": {
+        "PASS": 30
+    },
+    "annotation_validation_issues": 0,
+    "reports": {
+        "image_report": "audit_reports\\selected_image_validation\\selected_image_validation.csv",
+        "annotation_issues": "audit_reports\\selected_image_validation\\annotation_validation_issues.csv"
+    }
+}

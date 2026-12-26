@@ -1,0 +1,12 @@
+﻿{
+    "experiment_name": "bangla_ocr_pilot",
+    "image_id": 19704,
+    "image_path": "archive/badlad_train/badlad_train/f14c10ee-ca4d-45da-9e39-8805bf4c0165.png",
+    "language": "ben",
+    "page_segmentation_mode": 3,
+    "ocr_engine": "tesseract",
+    "output_directory": "results/ocr_pilot",
+    "save_text": true,
+    "save_word_data": true,
+    "save_metadata": true
+}

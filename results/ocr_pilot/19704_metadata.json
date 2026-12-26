@@ -1,0 +1,26 @@
+{
+    "experiment_name": "bangla_ocr_pilot",
+    "image_id": "19704",
+    "source_image": "archive/badlad_train/badlad_train/f14c10ee-ca4d-45da-9e39-8805bf4c0165.png",
+    "source_filename": "f14c10ee-ca4d-45da-9e39-8805bf4c0165.png",
+    "image_dimensions": {
+        "width": 2048,
+        "height": 3072
+    },
+    "image_format": "PNG",
+    "image_mode": "RGB",
+    "image_sha256": "18bd32fe58d4bab7d9a0e2996cb687f18b9f9b063db08727718457471a107923",
+    "ocr_engine": "tesseract",
+    "tesseract_version": "5.5.6.20261219",
+    "pytesseract_version": "0.3.13",
+    "pillow_version": "13.0.0",
+    "language": "ben",
+    "page_segmentation_mode": 3,
+    "tesseract_config": "--psm 3",
+    "timestamp_utc": "2026-12-26T16:47:35.809818+00:00",
+    "processing_time_seconds": 24.529,
+    "outputs": {
+        "raw_text": "19704_raw.txt",
+        "word_data": "19704_words.tsv"
+    }
+}
