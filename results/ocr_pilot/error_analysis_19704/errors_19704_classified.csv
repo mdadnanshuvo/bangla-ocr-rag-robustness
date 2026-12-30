@@ -1,0 +1,59 @@
+﻿error_id,operation,reference,ocr,ref_index,ocr_index,reference_context,ocr_context,category,interpretation,confidence
+1,substitution,ভূ,ভু,11,11,মার্কস পাঠের ভূমিকা পেরেছিলেন,মার্কস পাঠের ভুমিকা পেরেছিলেন,vowel_sign_confusion,Bengali vowel sign or vowel representation changed,medium
+2,insertion,, ,20,20,মিকা পেরেছিলেন। এর পরপর,মিকা পেরেছিলেন | এর পরপ,whitespace_insertion,An additional whitespace character appears in the OCR output,medium
+3,substitution,।,|,20,21,মিকা পেরেছিলেন। এর পরপর,কা পেরেছিলেন | এর পরপর,punctuation_or_symbol_confusion,Punctuation mark or symbol recognised as a different character,medium
+4,substitution,তাঁ,তা,31,32,র পরপরই তাঁর মৃত্যু ঘটে।,র পরপরই তার মৃত্যু ঘটে ,nasalisation_diacritic_loss,Chandrabindu/nasalisation mark appears to be lost,medium
+5,insertion,, ,39,40,তাঁর মৃত্যু ঘটে। দেড় পাতার ,তার মৃত্যু ঘটে | দেড় পাতার,whitespace_insertion,An additional whitespace character appears in the OCR output,medium
+6,substitution,।,|,39,41,তাঁর মৃত্যু ঘটে। দেড় পাতার ,র মৃত্যু ঘটে | দেড় পাতার ,punctuation_or_symbol_confusion,Punctuation mark or symbol recognised as a different character,medium
+7,substitution,“,"""",74,76," দিয়েছিলেন, “এখানে এসে পা"," দিয়েছিলেন, ""এখানে এসে পা",quotation_mark_error,Quotation mark inserted or recognised as a different quote character,medium
+8,substitution,ণ্ডু,ঙু,83,85,এখানে এসে পাণ্ডুলিপি থেমে গিয়ে,এখানে এসে পাঙুলিপি থেমে গিয়ে,conjunct_or_cluster_corruption,Bengali consonant conjunct or cluster altered or partially lost,low
+9,insertion,,"""",93,95,পি থেমে গিয়েছে” পাণ্ডুলিপির প,"পি থেমে গিয়েছে"" « পাণুলিপির",quotation_mark_error,Quotation mark inserted or recognised as a different quote character,medium
+10,insertion,, ,93,96,পি থেমে গিয়েছে” পাণ্ডুলিপির প," থেমে গিয়েছে"" « পাণুলিপির ",whitespace_insertion,An additional whitespace character appears in the OCR output,medium
+11,substitution,”,«,93,97,পি থেমে গিয়েছে” পাণ্ডুলিপির প,"থেমে গিয়েছে"" « পাণুলিপির প",quotation_mark_error,Quotation mark inserted or recognised as a different quote character,medium
+12,substitution,ণ্ডু,ণু,96,100,মে গিয়েছে” পাণ্ডুলিপির পরের ,"গিয়েছে"" « পাণুলিপির পরের ",conjunct_or_cluster_corruption,Bengali consonant conjunct or cluster altered or partially lost,low
+13,substitution,“,"""",134,138,ন্ন হয় নি। “এখানে এসে পা,"ন্ন হয় নি। ""এখানে এসে পা",quotation_mark_error,Quotation mark inserted or recognised as a different quote character,medium
+14,substitution,ণ্ডু,ঙ্ছু,143,147,এখানে এসে পাণ্ডুলিপি থেমে গিয়ে,এখানে এসে পাঙ্ছুলিপি থেমে গিয়ে,conjunct_or_cluster_corruption,Bengali consonant conjunct or cluster altered or partially lost,low
+15,substitution,লে,লি,187,191,সের পাণ্ডুলিপি লেখা বন্ধের পর,সের পাণ্ডুলিপি লিখা বন্ধের পর,vowel_sign_confusion,Bengali vowel sign or vowel representation changed,medium
+16,insertion,, ,199,203,ন্ধের পর থেকে। বিক্ষিপ্তভাবে আ,ন্ধের পর থেকে । বিক্ষিপ্তভাবে ,whitespace_insertion,An additional whitespace character appears in the OCR output,medium
+17,substitution,সং, ,267,272,এমনকি শ্রেণী-সংক্রান্ত আলোচনায়,এমনকি শ্রেণী- ক্রোন্ত আলোচনায়,Bengali_text_component_deletion,A Bengali character sequence appears to have been replaced by whitespace,low
+18,substitution,ক্রা,ক্রো,268,273,মনকি শ্রেণী-সংক্রান্ত আলোচনায় ,মনকি শ্রেণী- ক্রোন্ত আলোচনায় ,vowel_sign_confusion,Bengali vowel sign or vowel representation changed,medium
+19,insertion,, ,326,331,হয় নি এখনো। ফলে ‘শ্রেণী’,হয় নি এখনো | ফলে 'শ্রেণী,whitespace_insertion,An additional whitespace character appears in the OCR output,medium
+20,substitution,।,|,326,332,হয় নি এখনো। ফলে ‘শ্রেণী’,য় নি এখনো | ফলে 'শ্রেণী',punctuation_or_symbol_confusion,Punctuation mark or symbol recognised as a different character,medium
+21,substitution,‘,',331,337,এখনো। ফলে ‘শ্রেণী’ শব্দটির,খনো | ফলে 'শ্রেণী' শব্দটির,quotation_mark_error,Quotation mark inserted or recognised as a different quote character,medium
+22,substitution,’,',334,340,। ফলে ‘শ্রেণী’ শব্দটির নানা,| ফলে 'শ্রেণী' শব্দটির নানা,quotation_mark_error,Quotation mark inserted or recognised as a different quote character,medium
+23,substitution,যা,a,360,366,র লক্ষ করা যায়। অতি প্রতি,র লক্ষ করা ag) অতি প্রতি,cross_script_corruption,Bengali text changed to Latin characters or Latin characters inserted,low
+24,substitution,য়,g,361,367, লক্ষ করা যায়। অতি প্রতিক্রি, লক্ষ করা ag) অতি প্রতিক্রি,cross_script_corruption,Bengali text changed to Latin characters or Latin characters inserted,low
+25,substitution,।,),362,368,লক্ষ করা যায়। অতি প্রতিক্রিয়া,লক্ষ করা ag) অতি প্রতিক্রিয়া,punctuation_or_symbol_confusion,Punctuation mark or symbol recognised as a different character,medium
+26,substitution,মা,যা,374,380, প্রতিক্রিয়াশীল মার্কস বিরোধী চি, প্রতিক্রিয়াশীল যার্কস বিরোধী চি,Bengali_consonant_substitution,Bengali consonant or consonant sequence replaced by another,medium
+27,substitution,ন্তা,ত্তা,383,389,"র্কস বিরোধী চিন্তাও শ্রেণী, শ্রেণী","র্কস বিরোধী চিত্তাও শ্রেণী, শ্রেণী",conjunct_or_cluster_corruption,Bengali consonant conjunct or cluster altered or partially lost,low
+28,substitution,শ্রে,খে,398,404,"শ্রেণী-সংগ্রাম, শ্রেণী-সচেতনতা ","শ্রেণী-সংগ্রাম, খেণী- সচেতনতা",conjunct_or_cluster_corruption,Bengali consonant conjunct or cluster altered or partially lost,low
+29,insertion,, ,401,407,"সংগ্রাম, শ্রেণী-সচেতনতা প্রভৃতি","সংগ্রাম, খেণী- সচেতনতা প্রভৃ",whitespace_insertion,An additional whitespace character appears in the OCR output,medium
+30,insertion,,A,454,461,", চেনা যায় না। এ অবস্থা ",", চেনা যায় AT | এ অব",cross_script_corruption,Bengali text changed to Latin characters or Latin characters inserted,low
+31,insertion,,T,454,462,", চেনা যায় না। এ অবস্থা ", চেনা যায় AT | এ অবস্থা,cross_script_corruption,Bengali text changed to Latin characters or Latin characters inserted,low
+32,substitution,না, ,454,463,", চেনা যায় না। এ অবস্থা ",চেনা যায় AT | এ অবস্থা ,Bengali_text_component_deletion,A Bengali character sequence appears to have been replaced by whitespace,low
+33,substitution,।,|,455,464, চেনা যায় না। এ অবস্থা থে,না যায় AT | এ অবস্থা থে,punctuation_or_symbol_confusion,Punctuation mark or symbol recognised as a different character,medium
+34,substitution,ষ্ক্র,ষ্ক,467,476,অবস্থা থেকে নিষ্ক্রমণের দুটো প,অবস্থা থেকে নিষ্কমণের দুটো প,conjunct_or_cluster_corruption,Bengali consonant conjunct or cluster altered or partially lost,low
+35,insertion,, ,526,535, সম্ভবত গৌণ। তাই আপাতত, সম্ভবত গৌণ । তাই আপাত,whitespace_insertion,An additional whitespace character appears in the OCR output,medium
+36,substitution,তাঁ,তা,602,612,সংক্রান্ত বিষয়ে তাঁর চিন্তার স্ববি,সংক্রান্ত বিষয়ে তার চিন্তার স্ববি,nasalisation_diacritic_loss,Chandrabindu/nasalisation mark appears to be lost,medium
+37,substitution,।,!,623,633,লো শনাক্ত করা। এই শনাক্তক,লো শনাক্ত করা! এই শলাক্তক,punctuation_or_symbol_confusion,Punctuation mark or symbol recognised as a different character,medium
+38,substitution,না,লা,629,639,করা। এই শনাক্তকরণ প্রক্রিয়া,করা! এই শলাক্তকরণ প্রক্রিয়া,Bengali_consonant_substitution,Bengali consonant or consonant sequence replaced by another,medium
+39,substitution,তাঁ,তা,646,656,র মধ্য দিয়ে তাঁর পরিণত উ,র মধ্য দিয়ে তার পরিণত উ,nasalisation_diacritic_loss,Chandrabindu/nasalisation mark appears to be lost,medium
+40,insertion,,F,707,717, একটা বড়ো কর্তব্য। দুই :, একটা বড়ো FSF | দুই ,cross_script_corruption,Bengali text changed to Latin characters or Latin characters inserted,low
+41,substitution,ক,S,707,718, একটা বড়ো কর্তব্য। দুই :,একটা বড়ো FSF | দুই :,cross_script_corruption,Bengali text changed to Latin characters or Latin characters inserted,low
+42,substitution,র্ত,F,708,719,একটা বড়ো কর্তব্য। দুই : ,কটা বড়ো FSF | দুই : ,cross_script_corruption,Bengali text changed to Latin characters or Latin characters inserted,low
+43,substitution,ব্য, ,709,720,কটা বড়ো কর্তব্য। দুই : লে,টা বড়ো FSF | দুই : লে,Bengali_text_component_deletion,A Bengali character sequence appears to have been replaced by whitespace,low
+44,substitution,।,|,710,721,টা বড়ো কর্তব্য। দুই : লেনি, বড়ো FSF | দুই : লেনি,punctuation_or_symbol_confusion,Punctuation mark or symbol recognised as a different character,medium
+45,insertion,, ,729,740, দ্বারস্থ হওয়া। শুধুমাত্র তাত্ত্বি, দ্বারস্থ হওয়া ৷ শুধুমাত্র তা,whitespace_insertion,An additional whitespace character appears in the OCR output,medium
+46,substitution,।,৷,729,741, দ্বারস্থ হওয়া। শুধুমাত্র তাত্ত্বি,দ্বারস্থ হওয়া ৷ শুধুমাত্র তাত্ত্বি,punctuation_or_symbol_confusion,Punctuation mark or symbol recognised as a different character,medium
+47,substitution,কী,কি,762,774,ক দিয়ে তিনি কীভাবে শ্রেণী শনা,ক দিয়ে তিনি কিভাবে শ্রেণী শনা,vowel_sign_confusion,Bengali vowel sign or vowel representation changed,medium
+48,substitution,কী,কি,788,800, তার ভিত্তিতে কীভাবে রণকৌশল, তার ভিত্তিতে কিভাবে রণকৌশল,vowel_sign_confusion,Bengali vowel sign or vowel representation changed,medium
+49,substitution,‘,',861,873,মধ্যেই কেবল ‘শ্রেণী’ শব্দটির,মধ্যেই কেবল 'শ্রেণী' শব্দটির,quotation_mark_error,Quotation mark inserted or recognised as a different quote character,medium
+50,substitution,’,',864,876, কেবল ‘শ্রেণী’ শব্দটির তাত্ত্বি, কেবল 'শ্রেণী' শব্দটির তাত্তি,quotation_mark_error,Quotation mark inserted or recognised as a different quote character,medium
+51,substitution,ত্ত্বি,ত্তি,872,884,’ শব্দটির তাত্ত্বিক ও প্রায়োগিক,' শব্দটির তাত্তিক ও প্রায়োগিক,conjunct_or_cluster_corruption,Bengali consonant conjunct or cluster altered or partially lost,low
+52,insertion,,f,923,935,"ন, যে কোনো বিপ্লবীর চিন্তা ও","ন, যে কোনো fades চিন্তা ",cross_script_corruption,Bengali text changed to Latin characters or Latin characters inserted,low
+53,substitution,বি,a,923,936,"ন, যে কোনো বিপ্লবীর চিন্তা ও",", যে কোনো fades চিন্তা ও",cross_script_corruption,Bengali text changed to Latin characters or Latin characters inserted,low
+54,substitution,প্ল,d,924,937,", যে কোনো বিপ্লবীর চিন্তা ও ", যে কোনো fades চিন্তা ও ,cross_script_corruption,Bengali text changed to Latin characters or Latin characters inserted,low
+55,substitution,বী,e,925,938, যে কোনো বিপ্লবীর চিন্তা ও চ,যে কোনো fades চিন্তা ও চ,cross_script_corruption,Bengali text changed to Latin characters or Latin characters inserted,low
+56,substitution,র,s,926,939,যে কোনো বিপ্লবীর চিন্তা ও চর্চা, কোনো fades চিন্তা ও চর্চা,cross_script_corruption,Bengali text changed to Latin characters or Latin characters inserted,low
+57,insertion,, ,969,982,চক হতে বাধ্য।,চক হতে বাধ্য |,whitespace_insertion,An additional whitespace character appears in the OCR output,medium
+58,substitution,।,|,969,983,চক হতে বাধ্য।,ক হতে বাধ্য |,punctuation_or_symbol_confusion,Punctuation mark or symbol recognised as a different character,medium

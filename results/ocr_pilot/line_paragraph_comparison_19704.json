@@ -1,0 +1,572 @@
+[
+  {
+    "block": 1,
+    "paragraph": 1,
+    "line": 1,
+    "bbox": [
+      321,
+      224,
+      486,
+      68
+    ],
+    "text": "৩৬ মার্কস পাঠের ভুমিকা",
+    "matches": [
+      {
+        "annotation_id": 416769,
+        "line_coverage": 0.1618
+      }
+    ]
+  },
+  {
+    "block": 2,
+    "paragraph": 1,
+    "line": 1,
+    "bbox": [
+      320,
+      336,
+      1435,
+      91
+    ],
+    "text": "পেরেছিলেন | এর পরপরই তার মৃত্যু ঘটে | দেড় পাতার শেষ লাইনের",
+    "matches": [
+      {
+        "annotation_id": 416769,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 2,
+    "paragraph": 1,
+    "line": 2,
+    "bbox": [
+      315,
+      422,
+      638,
+      73
+    ],
+    "text": "পর এঙ্গেলস লিখে দিয়েছিলেন,",
+    "matches": [
+      {
+        "annotation_id": 416769,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 2,
+    "paragraph": 1,
+    "line": 3,
+    "bbox": [
+      628,
+      512,
+      794,
+      72
+    ],
+    "text": "\"এখানে এসে পাঙুলিপি থেমে গিয়েছে\"",
+    "matches": [
+      {
+        "annotation_id": 416770,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 2,
+    "paragraph": 1,
+    "line": 4,
+    "bbox": [
+      384,
+      585,
+      1368,
+      128
+    ],
+    "text": "« পাণুলিপির পরের পাতাগুলো প্রণয়নের দায়িত্ব এখনো সম্পন্ন",
+    "matches": [
+      {
+        "annotation_id": 416770,
+        "line_coverage": 0.8755
+      },
+      {
+        "annotation_id": 416771,
+        "line_coverage": 0.0421
+      }
+    ]
+  },
+  {
+    "block": 2,
+    "paragraph": 1,
+    "line": 5,
+    "bbox": [
+      303,
+      672,
+      158,
+      44
+    ],
+    "text": "হয় নি।",
+    "matches": [
+      {
+        "annotation_id": 416771,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 1,
+    "line": 1,
+    "bbox": [
+      302,
+      826,
+      871,
+      79
+    ],
+    "text": "\"এখানে এসে পাঙ্ছুলিপি থেমে গিয়েছে”",
+    "matches": [
+      {
+        "annotation_id": 416772,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 1,
+    "line": 2,
+    "bbox": [
+      296,
+      903,
+      1455,
+      94
+    ],
+    "text": "শ্রেণী-সংক্রান্ত চিন্তা আসলেই থেমে রয়েছে মার্কসের পাণ্ডুলিপি লিখা",
+    "matches": [
+      {
+        "annotation_id": 416772,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 1,
+    "line": 3,
+    "bbox": [
+      288,
+      992,
+      1460,
+      89
+    ],
+    "text": "বন্ধের পর থেকে । বিক্ষিপ্তভাবে আলোচনা যে হয় নি তা নয়, কিন্তু তা",
+    "matches": [
+      {
+        "annotation_id": 416772,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 1,
+    "line": 4,
+    "bbox": [
+      288,
+      1073,
+      1460,
+      79
+    ],
+    "text": "হয়েছে বিক্ষিপ্তভাবেই, কোনো পরিণতি লাভ করে নি। এমনকি শ্রেণী-",
+    "matches": [
+      {
+        "annotation_id": 416772,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 1,
+    "line": 5,
+    "bbox": [
+      326,
+      1168,
+      1421,
+      68
+    ],
+    "text": "ক্রোন্ত আলোচনায় আমরা আগে মার্কসের যেসব স্ববিরোধিতার উল্লেখ",
+    "matches": [
+      {
+        "annotation_id": 416772,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 2,
+    "line": 1,
+    "bbox": [
+      279,
+      1237,
+      889,
+      72
+    ],
+    "text": "করেছি তার কোনো সুরাহা হয় নি এখনো |",
+    "matches": [
+      {
+        "annotation_id": 416772,
+        "line_coverage": 0.8611
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 3,
+    "line": 1,
+    "bbox": [
+      385,
+      1323,
+      1361,
+      74
+    ],
+    "text": "ফলে 'শ্রেণী' শব্দটির নানান প্রকার ব্যবহার লক্ষ করা ag) অতি",
+    "matches": [
+      {
+        "annotation_id": 416773,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 3,
+    "line": 2,
+    "bbox": [
+      276,
+      1403,
+      1468,
+      83
+    ],
+    "text": "প্রতিক্রিয়াশীল যার্কস বিরোধী চিত্তাও শ্রেণী, শ্রেণী-সংগ্রাম, খেণী-",
+    "matches": [
+      {
+        "annotation_id": 416773,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 3,
+    "line": 3,
+    "bbox": [
+      272,
+      1492,
+      1468,
+      73
+    ],
+    "text": "সচেতনতা প্রভৃতি শব্দ আউড়িয়ে অনায়াসেই প্রগতিশীলতার লেবাস",
+    "matches": [
+      {
+        "annotation_id": 416773,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 3,
+    "line": 4,
+    "bbox": [
+      273,
+      1585,
+      677,
+      55
+    ],
+    "text": "পরে ঘুরে বেড়ায়, চেনা যায় AT |",
+    "matches": [
+      {
+        "annotation_id": 416773,
+        "line_coverage": 1.0
+      },
+      {
+        "annotation_id": 416774,
+        "line_coverage": 0.1091
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 4,
+    "line": 1,
+    "bbox": [
+      378,
+      1662,
+      1366,
+      70
+    ],
+    "text": "এ অবস্থা থেকে নিষ্কমণের দুটো পথ অনুসরণের প্রস্তাব রাখছি",
+    "matches": [
+      {
+        "annotation_id": 416774,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 4,
+    "line": 2,
+    "bbox": [
+      265,
+      1752,
+      1471,
+      62
+    ],
+    "text": "এখানে, অন্য পথ হয়তো আছে, তবে সেসব সম্ভবত গৌণ । তাই",
+    "matches": [
+      {
+        "annotation_id": 416774,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 4,
+    "line": 3,
+    "bbox": [
+      256,
+      1829,
+      691,
+      69
+    ],
+    "text": "আপাতত আলোচনায় তুলছি না।",
+    "matches": [
+      {
+        "annotation_id": 416774,
+        "line_coverage": 0.913
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 5,
+    "line": 1,
+    "bbox": [
+      364,
+      1911,
+      1372,
+      82
+    ],
+    "text": "এক : মার্কসের চিন্তার প্রতি পর্যালোচনামূলক দৃষ্টিভঙ্গি গ্রহণ করা",
+    "matches": [
+      {
+        "annotation_id": 416775,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 5,
+    "line": 2,
+    "bbox": [
+      252,
+      1996,
+      1476,
+      66
+    ],
+    "text": "এবং শ্রেণী- সংক্রান্ত বিষয়ে তার চিন্তার স্ববিরোধিতাগুলো শনাক্ত করা!",
+    "matches": [
+      {
+        "annotation_id": 416775,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 5,
+    "line": 3,
+    "bbox": [
+      248,
+      2084,
+      1480,
+      60
+    ],
+    "text": "এই শলাক্তকরণ প্রক্রিয়ার মধ্য দিয়ে তার পরিণত উপপাদ্যগুলোকে",
+    "matches": [
+      {
+        "annotation_id": 416775,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 5,
+    "line": 4,
+    "bbox": [
+      240,
+      2169,
+      1487,
+      61
+    ],
+    "text": "আলাদা করা এবং বিকশিত করার অবিরল প্রয়াস চালানো এখনকার",
+    "matches": [
+      {
+        "annotation_id": 416775,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 5,
+    "line": 5,
+    "bbox": [
+      239,
+      2256,
+      431,
+      64
+    ],
+    "text": "একটা বড়ো FSF |",
+    "matches": [
+      {
+        "annotation_id": 416775,
+        "line_coverage": 1.0
+      },
+      {
+        "annotation_id": 416776,
+        "line_coverage": 0.5156
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 6,
+    "line": 1,
+    "bbox": [
+      336,
+      2343,
+      1387,
+      73
+    ],
+    "text": "দুই : লেনিনের দ্বারস্থ হওয়া ৷ শুধুমাত্র তাত্ত্বিক দিক নয়, ব্যবহারিক",
+    "matches": [
+      {
+        "annotation_id": 416776,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 6,
+    "line": 2,
+    "bbox": [
+      225,
+      2429,
+      1493,
+      62
+    ],
+    "text": "দিক দিয়ে তিনি কিভাবে শ্রেণী শনাক্ত করতেন এবং তার ভিত্তিতে",
+    "matches": [
+      {
+        "annotation_id": 416776,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 6,
+    "line": 3,
+    "bbox": [
+      224,
+      2516,
+      1494,
+      65
+    ],
+    "text": "কিভাবে রণকৌশল প্রণয়ন করতেন সেসব গভীর মনোযোগের সঙ্গে",
+    "matches": [
+      {
+        "annotation_id": 416776,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 6,
+    "line": 4,
+    "bbox": [
+      218,
+      2607,
+      1494,
+      65
+    ],
+    "text": "অনুধাবনের চেষ্টা করা। বিপ্লবী রাজনৈতিক চর্চার মধ্যেই কেবল 'শ্রেণী'",
+    "matches": [
+      {
+        "annotation_id": 416776,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 6,
+    "line": 5,
+    "bbox": [
+      215,
+      2694,
+      1497,
+      72
+    ],
+    "text": "শব্দটির তাত্তিক ও প্রায়োগিক অর্থের যথার্থতা খুঁজতে হবে। সেদিক",
+    "matches": [
+      {
+        "annotation_id": 416776,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "paragraph": 6,
+    "line": 6,
+    "bbox": [
+      214,
+      2784,
+      1495,
+      68
+    ],
+    "text": "থেকে শুধু লেনিনই নন, যে কোনো fades চিন্তা ও চর্চার মধ্যে এ",
+    "matches": [
+      {
+        "annotation_id": 416776,
+        "line_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "block": 4,
+    "paragraph": 1,
+    "line": 1,
+    "bbox": [
+      211,
+      2872,
+      1019,
+      72
+    ],
+    "text": "ধরনের অনুসন্ধিৎসু প্রবেশ ইতিবাচক হতে বাধ্য |",
+    "matches": [
+      {
+        "annotation_id": 416776,
+        "line_coverage": 1.0
+      }
+    ]
+  }
+]

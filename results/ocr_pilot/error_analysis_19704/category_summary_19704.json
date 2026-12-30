@@ -1,0 +1,17 @@
+{
+    "image_id": "19704",
+    "total_alignment_records": 58,
+    "classification_status": "preliminary_manual_classification",
+    "category_counts": {
+        "Bengali_consonant_substitution": 2,
+        "Bengali_text_component_deletion": 3,
+        "conjunct_or_cluster_corruption": 7,
+        "cross_script_corruption": 12,
+        "nasalisation_diacritic_loss": 3,
+        "punctuation_or_symbol_confusion": 9,
+        "quotation_mark_error": 8,
+        "vowel_sign_confusion": 5,
+        "whitespace_insertion": 9
+    },
+    "methodological_note": "Counts represent alignment-edit records, not necessarily independent visual OCR corruption events. Adjacent records may belong to the same corrupted word or phrase. Visual validation is still required."
+}

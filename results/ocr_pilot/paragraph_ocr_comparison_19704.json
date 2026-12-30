@@ -1,0 +1,158 @@
+[
+  {
+    "annotation_id": 416769,
+    "category_id": 0,
+    "bbox": [
+      287.0,
+      281.0,
+      1509.0,
+      216.0
+    ],
+    "overlapping_blocks": [
+      {
+        "block_id": 1,
+        "intersection_area": 5346.0,
+        "paragraph_coverage": 0.0164,
+        "block_coverage": 0.1618
+      },
+      {
+        "block_id": 2,
+        "intersection_area": 233772.0,
+        "paragraph_coverage": 0.7172,
+        "block_coverage": 0.4237
+      }
+    ]
+  },
+  {
+    "annotation_id": 416770,
+    "category_id": 0,
+    "bbox": [
+      485.0,
+      497.0,
+      1353.0,
+      209.0
+    ],
+    "overlapping_blocks": [
+      {
+        "block_id": 2,
+        "intersection_area": 265430.0,
+        "paragraph_coverage": 0.9387,
+        "block_coverage": 0.4811
+      }
+    ]
+  },
+  {
+    "annotation_id": 416771,
+    "category_id": 0,
+    "bbox": [
+      251.0,
+      640.0,
+      234.0,
+      102.0
+    ],
+    "overlapping_blocks": [
+      {
+        "block_id": 2,
+        "intersection_area": 13832.0,
+        "paragraph_coverage": 0.5795,
+        "block_coverage": 0.0251
+      }
+    ]
+  },
+  {
+    "annotation_id": 416772,
+    "category_id": 0,
+    "bbox": [
+      221.0,
+      802.0,
+      1563.0,
+      497.0
+    ],
+    "overlapping_blocks": [
+      {
+        "block_id": 3,
+        "intersection_area": 723690.0,
+        "paragraph_coverage": 0.9316,
+        "block_coverage": 0.2324
+      }
+    ]
+  },
+  {
+    "annotation_id": 416773,
+    "category_id": 0,
+    "bbox": [
+      227.0,
+      1323.0,
+      1563.0,
+      317.0
+    ],
+    "overlapping_blocks": [
+      {
+        "block_id": 3,
+        "intersection_area": 483108.0,
+        "paragraph_coverage": 0.975,
+        "block_coverage": 0.1551
+      }
+    ]
+  },
+  {
+    "annotation_id": 416774,
+    "category_id": 0,
+    "bbox": [
+      209.0,
+      1634.0,
+      1599.0,
+      258.0
+    ],
+    "overlapping_blocks": [
+      {
+        "block_id": 3,
+        "intersection_area": 396546.0,
+        "paragraph_coverage": 0.9612,
+        "block_coverage": 0.1273
+      }
+    ]
+  },
+  {
+    "annotation_id": 416775,
+    "category_id": 0,
+    "bbox": [
+      197.0,
+      1898.0,
+      1599.0,
+      437.0
+    ],
+    "overlapping_blocks": [
+      {
+        "block_id": 3,
+        "intersection_area": 671669.0,
+        "paragraph_coverage": 0.9612,
+        "block_coverage": 0.2157
+      }
+    ]
+  },
+  {
+    "annotation_id": 416776,
+    "category_id": 0,
+    "bbox": [
+      179.0,
+      2287.0,
+      1569.0,
+      671.0
+    ],
+    "overlapping_blocks": [
+      {
+        "block_id": 3,
+        "intersection_area": 866710.0,
+        "paragraph_coverage": 0.8232,
+        "block_coverage": 0.2783
+      },
+      {
+        "block_id": 4,
+        "intersection_area": 73368,
+        "paragraph_coverage": 0.0697,
+        "block_coverage": 1.0
+      }
+    ]
+  }
+]
