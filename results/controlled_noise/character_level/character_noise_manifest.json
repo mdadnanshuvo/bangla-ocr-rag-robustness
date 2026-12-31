@@ -1,0 +1,93 @@
+{
+    "experiment": "Bengali character-level synthetic noise",
+    "source_file": "data\\ground_truth\\19704_reference.txt",
+    "source_sha256": "ce7b12a61cf69a2b87ac595c9ec6ceb1b2a57f943fd2e8fc502a33f68a5b3658",
+    "normalization": "NFC and collapsed whitespace",
+    "random_seed": 42,
+    "noise_operations": [
+        "consonant_substitution",
+        "vowel_sign_substitution",
+        "diacritic_deletion",
+        "character_deletion",
+        "conjunct_corruption"
+    ],
+    "rate_definition": "Proportion of eligible Bengali graphemes selected for one corruption operation.",
+    "total_graphemes": 970,
+    "eligible_graphemes": 637,
+    "conditions": {
+        "00pct": {
+            "target_rate": 0.0,
+            "eligible_graphemes": 637,
+            "target_corrupted_graphemes": 0,
+            "actual_corrupted_graphemes": 0,
+            "actual_corruption_rate": 0.0,
+            "operation_counts": {},
+            "seed": 42,
+            "output_file": "19704_char_noise_00pct_seed42.txt",
+            "output_sha256": "6b9cd917e69c87cbe03024f9db63538159c1f449b1de87a1fdac3f694c9b99fe"
+        },
+        "01pct": {
+            "target_rate": 0.01,
+            "eligible_graphemes": 637,
+            "target_corrupted_graphemes": 6,
+            "actual_corrupted_graphemes": 6,
+            "actual_corruption_rate": 0.009419152276295133,
+            "operation_counts": {
+                "character_deletion": 2,
+                "conjunct_corruption": 1,
+                "consonant_substitution": 2,
+                "vowel_sign_substitution": 1
+            },
+            "seed": 42,
+            "output_file": "19704_char_noise_01pct_seed42.txt",
+            "output_sha256": "4b879eb8c1ffb62f26952bb64a4fd8a5f3f209eef467c579d33dc6ee18d6c716"
+        },
+        "03pct": {
+            "target_rate": 0.03,
+            "eligible_graphemes": 637,
+            "target_corrupted_graphemes": 19,
+            "actual_corrupted_graphemes": 19,
+            "actual_corruption_rate": 0.029827315541601257,
+            "operation_counts": {
+                "character_deletion": 4,
+                "consonant_substitution": 11,
+                "vowel_sign_substitution": 4
+            },
+            "seed": 42,
+            "output_file": "19704_char_noise_03pct_seed42.txt",
+            "output_sha256": "e4b490bd83082aead3b32c7ec0bb9bf5f53c77a1e8dbcfca03d626925172f501"
+        },
+        "05pct": {
+            "target_rate": 0.05,
+            "eligible_graphemes": 637,
+            "target_corrupted_graphemes": 32,
+            "actual_corrupted_graphemes": 32,
+            "actual_corruption_rate": 0.05023547880690738,
+            "operation_counts": {
+                "consonant_substitution": 15,
+                "character_deletion": 9,
+                "vowel_sign_substitution": 7,
+                "conjunct_corruption": 1
+            },
+            "seed": 42,
+            "output_file": "19704_char_noise_05pct_seed42.txt",
+            "output_sha256": "e3341b85fe7dfc3678a202fc19320edf95e9493a74c044be0c9b9c65071e2629"
+        },
+        "10pct": {
+            "target_rate": 0.1,
+            "eligible_graphemes": 637,
+            "target_corrupted_graphemes": 64,
+            "actual_corrupted_graphemes": 64,
+            "actual_corruption_rate": 0.10047095761381476,
+            "operation_counts": {
+                "character_deletion": 11,
+                "consonant_substitution": 37,
+                "vowel_sign_substitution": 13,
+                "conjunct_corruption": 3
+            },
+            "seed": 42,
+            "output_file": "19704_char_noise_10pct_seed42.txt",
+            "output_sha256": "68c450f3e09619f35b233d591c4b98f6dc1aa9e82ee8ee1a8895ee47b643cee6"
+        }
+    }
+}

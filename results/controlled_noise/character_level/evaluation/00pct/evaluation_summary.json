@@ -1,0 +1,38 @@
+{
+    "experiment_id": "19704",
+    "normalization": {
+        "unicode": "NFC",
+        "whitespace": "Collapsed to single spaces",
+        "punctuation": "Preserved",
+        "spelling": "Preserved"
+    },
+    "input_files": {
+        "ocr_file": "results\\controlled_noise\\character_level\\19704_char_noise_00pct_seed42.txt",
+        "reference_file": "data\\ground_truth\\19704_reference.txt",
+        "ocr_sha256": "6b9cd917e69c87cbe03024f9db63538159c1f449b1de87a1fdac3f694c9b99fe",
+        "reference_sha256": "ce7b12a61cf69a2b87ac595c9ec6ceb1b2a57f943fd2e8fc502a33f68a5b3658"
+    },
+    "metrics": {
+        "CER": {
+            "edit_distance": 0,
+            "reference_units": 1579,
+            "hypothesis_units": 1579,
+            "error_rate": 0.0,
+            "error_percentage": 0.0
+        },
+        "WER": {
+            "edit_distance": 0,
+            "reference_units": 234,
+            "hypothesis_units": 234,
+            "error_rate": 0.0,
+            "error_percentage": 0.0
+        },
+        "GER": {
+            "edit_distance": 0,
+            "reference_units": 970,
+            "hypothesis_units": 970,
+            "error_rate": 0.0,
+            "error_percentage": 0.0
+        }
+    }
+}
