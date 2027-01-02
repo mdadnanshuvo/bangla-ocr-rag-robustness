@@ -1,0 +1,132 @@
+{
+    "experiment": "Bengali structural-level synthetic noise",
+    "document_id": "19704",
+    "source_file": "data\\ground_truth\\19704_reference.txt",
+    "source_file_sha256": "ce7b12a61cf69a2b87ac595c9ec6ceb1b2a57f943fd2e8fc502a33f68a5b3658",
+    "decoded_text_sha256": "ce7b12a61cf69a2b87ac595c9ec6ceb1b2a57f943fd2e8fc502a33f68a5b3658",
+    "random_seed": 42,
+    "heading_preserved": true,
+    "original_body_paragraphs": 6,
+    "original_sentence_count": 16,
+    "eligible_merge_boundaries": 5,
+    "eligible_split_boundaries": 10,
+    "normalization": "No Unicode normalization; whitespace ignored only during content-integrity validation.",
+    "conditions": {
+        "00_baseline": {
+            "merge_count": 0,
+            "split_count": 0,
+            "merge_positions": [],
+            "split_positions": [],
+            "original_body_paragraphs": 6,
+            "generated_body_paragraphs": 6,
+            "content_integrity": "PASS",
+            "output_file": "19704_structural_00_baseline_seed42.txt",
+            "output_sha256": "4337bc51d976fab9d8912bcd48ee18b90c6e892fea8b4e35d4c250bf83c03071"
+        },
+        "01_split": {
+            "merge_count": 0,
+            "split_count": 1,
+            "merge_positions": [],
+            "split_positions": [
+                {
+                    "original_paragraph_index": 1,
+                    "after_sentence": 2
+                }
+            ],
+            "original_body_paragraphs": 6,
+            "generated_body_paragraphs": 7,
+            "content_integrity": "PASS",
+            "output_file": "19704_structural_01_split_seed42.txt",
+            "output_sha256": "f3994980c711b812fb581ef11302b7691200cfb5e1c80982c2393e45f357be84"
+        },
+        "02_split": {
+            "merge_count": 0,
+            "split_count": 2,
+            "merge_positions": [],
+            "split_positions": [
+                {
+                    "original_paragraph_index": 1,
+                    "after_sentence": 1
+                },
+                {
+                    "original_paragraph_index": 1,
+                    "after_sentence": 2
+                }
+            ],
+            "original_body_paragraphs": 6,
+            "generated_body_paragraphs": 8,
+            "content_integrity": "PASS",
+            "output_file": "19704_structural_02_split_seed42.txt",
+            "output_sha256": "1258ec65d1e13dc4eaec22b746632e54f29a6cb4163189b7e001b95918c61e08"
+        },
+        "03_split": {
+            "merge_count": 0,
+            "split_count": 3,
+            "merge_positions": [],
+            "split_positions": [
+                {
+                    "original_paragraph_index": 1,
+                    "after_sentence": 1
+                },
+                {
+                    "original_paragraph_index": 1,
+                    "after_sentence": 2
+                },
+                {
+                    "original_paragraph_index": 3,
+                    "after_sentence": 1
+                }
+            ],
+            "original_body_paragraphs": 6,
+            "generated_body_paragraphs": 9,
+            "content_integrity": "PASS",
+            "output_file": "19704_structural_03_split_seed42.txt",
+            "output_sha256": "f700d7b071460155616b19a46b1b2c1b2f894301acb357e1a7b1ab75c70a2672"
+        },
+        "01_merge": {
+            "merge_count": 1,
+            "split_count": 0,
+            "merge_positions": [
+                0
+            ],
+            "split_positions": [],
+            "original_body_paragraphs": 6,
+            "generated_body_paragraphs": 5,
+            "content_integrity": "PASS",
+            "output_file": "19704_structural_01_merge_seed42.txt",
+            "output_sha256": "20f9e52cfb158cc664a48c1830d1c692b72a21a6a665fa7c69e202b6915b53f1"
+        },
+        "02_merge": {
+            "merge_count": 2,
+            "split_count": 0,
+            "merge_positions": [
+                0,
+                4
+            ],
+            "split_positions": [],
+            "original_body_paragraphs": 6,
+            "generated_body_paragraphs": 4,
+            "content_integrity": "PASS",
+            "output_file": "19704_structural_02_merge_seed42.txt",
+            "output_sha256": "72e4090ad063138b9fc2ee0e7721325e77e46d0b7c6b82649cae9083ac9dbe6c"
+        },
+        "01_mixed": {
+            "merge_count": 1,
+            "split_count": 1,
+            "merge_positions": [
+                0
+            ],
+            "split_positions": [
+                {
+                    "original_paragraph_index": 1,
+                    "after_sentence": 1
+                }
+            ],
+            "original_body_paragraphs": 6,
+            "generated_body_paragraphs": 6,
+            "content_integrity": "PASS",
+            "output_file": "19704_structural_01_mixed_seed42.txt",
+            "output_sha256": "53e27186eae67da96279ba27b5e5ecf5037521b7ec762f6ba4113c80a79ae6f7"
+        }
+    }
+}
